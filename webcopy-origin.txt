@@ -1,0 +1,876 @@
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62b2b28fe4da58557ef43d8e_store-hamburg-p-500.jpeg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b28fe4da58557ef43d8e_store-hamburg-p-500.jpeg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62b2b28fe4da58557ef43d8e_store-hamburg.jpg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b28fe4da58557ef43d8e_store-hamburg-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62b2b29d856d2659f08b996b_store-lisbon-p-500.jpeg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b29d856d2659f08b996b_store-lisbon-p-500.jpeg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62b2b29d856d2659f08b996b_store-lisbon.jpg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b29d856d2659f08b996b_store-lisbon-1.jpg
+Content Type: image/jpeg
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo-p-2000.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon-p-2000.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin-p-2000.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york-p-2000.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-p-1600.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona-p-2000.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-p-2000.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f6349432bc106f7217d_product-enter-04-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f6349432bc106f7217d_product-enter-04-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f6349432bc106f7217d_product-enter-04.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f6349432bc106f7217d_product-enter-04-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f635d3ddbc9ed7bee68_product-enter-03-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f635d3ddbc9ed7bee68_product-enter-03-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f635d3ddbc9ed7bee68_product-enter-03.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f635d3ddbc9ed7bee68_product-enter-03-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f3badfd2340_product-enter-02-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f3badfd2340_product-enter-02-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f3badfd2340_product-enter-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f3badfd2340_product-enter-02-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f4b49fd2341_product-enter-01-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f4b49fd2341_product-enter-01-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f4b49fd2341_product-enter-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f4b49fd2341_product-enter-01-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d280775d3ddbd30f7bfb7e_product-enter-07-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280775d3ddbd30f7bfb7e_product-enter-07-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d280775d3ddbd30f7bfb7e_product-enter-07.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280775d3ddbd30f7bfb7e_product-enter-07-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d280777277560d636e1b7b_product-enter-08-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280777277560d636e1b7b_product-enter-08-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d280777277560d636e1b7b_product-enter-08.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280777277560d636e1b7b_product-enter-08-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d281297fcc9c128983a2b0_product-enter-09-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d281297fcc9c128983a2b0_product-enter-09-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d281297fcc9c128983a2b0_product-enter-09.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d281297fcc9c128983a2b0_product-enter-09-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d8562a1d5269f6ab240bd5_home-images-bg.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d8562a1d5269f6ab240bd5_home-images-bg.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/62d8562a78a3c17e5a6d66f1_home-hero-bg.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d8562a78a3c17e5a6d66f1_home-hero-bg.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d5e846c06a12dc1bcc_room-oslo-preview-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d5e846c06a12dc1bcc_room-oslo-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d5e846c06a12dc1bcc_room-oslo-preview-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d60ee1f19ef5ab3512_room-new-york-preview-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d60ee1f19ef5ab3512_room-new-york-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d60ee1f19ef5ab3512_room-new-york-preview-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d649442a3960a31b3b_room-lisbon-preview-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d649442a3960a31b3b_room-lisbon-preview-p-1080.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d649442a3960a31b3b_room-lisbon-preview-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d649442a3960a31b3b_room-lisbon-preview-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d649442a3960a31b3b_room-lisbon-preview-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d649442a3960a31b3b_room-lisbon-preview-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/632ee0d649442a3960a31b3b_room-lisbon-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d649442a3960a31b3b_room-lisbon-preview-1.webp
+Content Type: image/webp
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/css/solve-template.webflow.4c4739c6c.min.css
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\css\solve-template.webflow.4c4739c6c.min.css
+Content Type: text/css
+
+Uri: https://assets-global.website-files.com/62ad735180e290601ef78dcb/js/webflow.0606ed2bf.js
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\js\webflow.0606ed2bf.js
+Content Type: text/javascript
+
+Uri: https://assets.website-files.com/62ad735180e290601ef78dcb/62ad7500ee92af1fee479491_NewYork.otf
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad7500ee92af1fee479491_NewYork.otf
+Content Type: application/x-font-otf
+
+Uri: https://assets.website-files.com/62ad735180e290601ef78dcb/62ad755acf072f1d2954cd34_CabinetGrotesk-Medium.woff
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad755acf072f1d2954cd34_CabinetGrotesk-Medium.woff
+Content Type: application/x-font-woff
+
+Uri: https://assets.website-files.com/62ad735180e290601ef78dcb/62ad756942bdf85eb1d8f87a_CabinetGrotesk-Regular.woff
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad756942bdf85eb1d8f87a_CabinetGrotesk-Regular.woff
+Content Type: application/x-font-woff
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d2966b5d3ddbc2497cecdc_journal-interior-design-trends-2022.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d2966b5d3ddbc2497cecdc_journal-interior-design-trends-2022.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d29691459b1075edaf1606_journal-minimal-interior.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d29691459b1075edaf1606_journal-minimal-interior.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d296bf7fcc9ccff284a144_journal-design-in-the-future.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d296bf7fcc9ccff284a144_journal-design-in-the-future.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cefd75565810d7e02008_lookbook-21-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cefd75565810d7e02008_lookbook-21-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cefd75565810d7e02008_lookbook-21.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cefd75565810d7e02008_lookbook-21.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf139c1357c882b32455_lookbook-20-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf139c1357c882b32455_lookbook-20-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf139c1357c882b32455_lookbook-20.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf139c1357c882b32455_lookbook-20.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf237556586d68e02218_lookbook-19-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf237556586d68e02218_lookbook-19-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf237556586d68e02218_lookbook-19.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf237556586d68e02218_lookbook-19.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf33cb5c40e8da9934fd_lookbook-17-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf33cb5c40e8da9934fd_lookbook-17-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf33cb5c40e8da9934fd_lookbook-17.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf33cb5c40e8da9934fd_lookbook-17.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf3efc49d77bfbee6d55_lookbook-16-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf3efc49d77bfbee6d55_lookbook-16-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf3efc49d77bfbee6d55_lookbook-16.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf3efc49d77bfbee6d55_lookbook-16.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf53074c2e132433dce0_lookbook-14-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf53074c2e132433dce0_lookbook-14-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf53074c2e132433dce0_lookbook-14.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf53074c2e132433dce0_lookbook-14.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf5d88eb8ae45caa6cd9_lookbook-13-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf5d88eb8ae45caa6cd9_lookbook-13-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf5d88eb8ae45caa6cd9_lookbook-13.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf5d88eb8ae45caa6cd9_lookbook-13.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf68af5e2e397eae2f0f_lookbook-12-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf68af5e2e397eae2f0f_lookbook-12-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3cf68af5e2e397eae2f0f_lookbook-12.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3cf68af5e2e397eae2f0f_lookbook-12.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d091a64f26b34eed4e53_lookbook-18-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d091a64f26b34eed4e53_lookbook-18-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d091a64f26b34eed4e53_lookbook-18.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d091a64f26b34eed4e53_lookbook-18.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d0999c13575adeb34267_lookbook-15-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d0999c13575adeb34267_lookbook-15-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d0999c13575adeb34267_lookbook-15.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d0999c13575adeb34267_lookbook-15.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d0c5fc49d72974ee7e04_lookbook-11-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d0c5fc49d72974ee7e04_lookbook-11-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d0c5fc49d72974ee7e04_lookbook-11.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d0c5fc49d72974ee7e04_lookbook-11.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2a034f182427e9d6d42_lookbook-12-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2a034f182427e9d6d42_lookbook-12-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2a034f182427e9d6d42_lookbook-12.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2a034f182427e9d6d42_lookbook-12.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2a56105de68cb377a45_lookbook-13-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2a56105de68cb377a45_lookbook-13-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2a56105de68cb377a45_lookbook-13.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2a56105de68cb377a45_lookbook-13.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2aa19f62c74e3df331f_lookbook-14-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2aa19f62c74e3df331f_lookbook-14-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2aa19f62c74e3df331f_lookbook-14.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2aa19f62c74e3df331f_lookbook-14.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2af19f62c4d80df336e_lookbook-15-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2af19f62c4d80df336e_lookbook-15-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2af19f62c4d80df336e_lookbook-15.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2af19f62c4d80df336e_lookbook-15.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2b4a73d9009189a90d4_lookbook-16-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2b4a73d9009189a90d4_lookbook-16-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2b4a73d9009189a90d4_lookbook-16.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2b4a73d9009189a90d4_lookbook-16.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ba19f62c2912df33dd_lookbook-17-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ba19f62c2912df33dd_lookbook-17-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ba19f62c2912df33dd_lookbook-17.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ba19f62c2912df33dd_lookbook-17.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2c0074c2e31f8341bb9_lookbook-18-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2c0074c2e31f8341bb9_lookbook-18-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2c0074c2e31f8341bb9_lookbook-18.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2c0074c2e31f8341bb9_lookbook-18.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2c57277567b597f17fc_lookbook-19-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2c57277567b597f17fc_lookbook-19-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2c57277567b597f17fc_lookbook-19.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2c57277567b597f17fc_lookbook-19.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ca9c1357812fb3645e_lookbook-20-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ca9c1357812fb3645e_lookbook-20-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ca9c1357812fb3645e_lookbook-20.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ca9c1357812fb3645e_lookbook-20.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ce88eb8a0156aa8da5_lookbook-21-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ce88eb8a0156aa8da5_lookbook-21-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3d2ce88eb8a0156aa8da5_lookbook-21.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3d2ce88eb8a0156aa8da5_lookbook-21.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3dd245d3ddb44918cea62_product-modern-chair-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3dd245d3ddb44918cea62_product-modern-chair-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3dd7049ba53075edaa0d3_product-elegant-lamp-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3dd7049ba53075edaa0d3_product-elegant-lamp-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d3dd8c49ba530984daa273_product-black-chair-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d3dd8c49ba530984daa273_product-black-chair-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d927b425124f3ae09549e7_product-modern-chair-preivew-small.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d927b425124f3ae09549e7_product-modern-chair-preivew-small.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d927bf7d064ab61512652d_product-elegant-lamp-preivew-small.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d927bf7d064ab61512652d_product-elegant-lamp-preivew-small.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d927cc426f596af5eb02a8_product-black-chair-preivew-small.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d927cc426f596af5eb02a8_product-black-chair-preivew-small.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d92d03d8f3b1799d682539_product-lisbon-sofa-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d92d03d8f3b1799d682539_product-lisbon-sofa-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d92d524f022f79d75fef91_product-retro-chair-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d92d524f022f79d75fef91_product-retro-chair-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c38a2e3f6b46014025_product-demo-gallery-02-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c38a2e3f6b46014025_product-demo-gallery-02-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c38a2e3f6b46014025_product-demo-gallery-02-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c38a2e3f6b46014025_product-demo-gallery-02-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c38a2e3f6b46014025_product-demo-gallery-02-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c38a2e3f6b46014025_product-demo-gallery-02-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c38a2e3f6b46014025_product-demo-gallery-02-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c38a2e3f6b46014025_product-demo-gallery-02-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c38a2e3f6b46014025_product-demo-gallery-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c38a2e3f6b46014025_product-demo-gallery-02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c549c0124b42c66c97_product-demo-gallery-03-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c549c0124b42c66c97_product-demo-gallery-03-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c549c0124b42c66c97_product-demo-gallery-03-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c549c0124b42c66c97_product-demo-gallery-03-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c549c0124b42c66c97_product-demo-gallery-03-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c549c0124b42c66c97_product-demo-gallery-03-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c549c0124b42c66c97_product-demo-gallery-03-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c549c0124b42c66c97_product-demo-gallery-03-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62d935c549c0124b42c66c97_product-demo-gallery-03.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62d935c549c0124b42c66c97_product-demo-gallery-03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-1080.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-1600.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-500.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-800.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62dfc5f2e4b6b236e06ad464_product-demo-gallery-01-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e2900f1bf78dda/62dfc5f2e4b6b236e06ad464_product-demo-gallery-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e2900f1bf78dda\62dfc5f2e4b6b236e06ad464_product-demo-gallery-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62ad735180e2906a59f78df2_Placeholder.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad735180e2906a59f78df2_Placeholder.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62ad74ad3249a9845ea2d34e_webclip.png
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad74ad3249a9845ea2d34e_webclip.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62ad74b2e7e7cf852b4e1053_favicon.png
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62ad74b2e7e7cf852b4e1053_favicon.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62b2b28fe4da58557ef43d8e_store-hamburg.jpg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b28fe4da58557ef43d8e_store-hamburg.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62b2b29d856d2659f08b996b_store-lisbon.jpg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62b2b29d856d2659f08b996b_store-lisbon.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d1af933c2fa5e14dea7a97_room-oslo.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d1af933c2fa5e14dea7a97_room-oslo.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d272f509ffbd67928356f8_room-lisbon.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f509ffbd67928356f8_room-lisbon.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d272f55bbb74f2fc537ca4_room-berlin.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f55bbb74f2fc537ca4_room-berlin.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d272f5633c390ae3d606b6_room-new-york.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5633c390ae3d606b6_room-new-york.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d272f5af5e2e2b559da6ea_room-barcelona.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d272f5af5e2e2b559da6ea_room-barcelona.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d27c9449432b3f9cf7036d_logo.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27c9449432b3f9cf7036d_logo.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d27f6349432bc106f7217d_product-enter-04.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f6349432bc106f7217d_product-enter-04.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d27f635d3ddbc9ed7bee68_product-enter-03.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f635d3ddbc9ed7bee68_product-enter-03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f3badfd2340_product-enter-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f3badfd2340_product-enter-02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d27f63aa648f4b49fd2341_product-enter-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d27f63aa648f4b49fd2341_product-enter-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d280775d3ddbd30f7bfb7e_product-enter-07.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280775d3ddbd30f7bfb7e_product-enter-07.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d280777277560d636e1b7b_product-enter-08.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d280777277560d636e1b7b_product-enter-08.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d281297fcc9c128983a2b0_product-enter-09.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d281297fcc9c128983a2b0_product-enter-09.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d291c27556588710d0f043_logo-inverse.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d291c27556588710d0f043_logo-inverse.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d9443f16e6d11066cd8a60_room-oslo-detail-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d9443f16e6d11066cd8a60_room-oslo-detail-02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d9443fc2def4f5846d1f78_room-oslo-detail-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d9443fc2def4f5846d1f78_room-oslo-detail-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d94660671a8c12c4e5a58e_room-new-york-detail-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d94660671a8c12c4e5a58e_room-new-york-detail-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d9466a745ca77ca5f7d1bb_room-new-york-detail-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d9466a745ca77ca5f7d1bb_room-new-york-detail-02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d94740d4ea775c7a04bd90_room-lisbon-detail-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d94740d4ea775c7a04bd90_room-lisbon-detail-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d9484d49c0124fe0c734e2_room-berlin-detail-02.jpg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d9484d49c0124fe0c734e2_room-berlin-detail-02.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d9485938c65e20c3a6d781_room-berlin-detail-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d9485938c65e20c3a6d781_room-berlin-detail-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d948c2cae82818e29de8a8_room-madrid-detail-01.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d948c2cae82818e29de8a8_room-madrid-detail-01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/62d948f87ce66b31b2f9e5e7_room-madrid-detail-02.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\62d948f87ce66b31b2f9e5e7_room-madrid-detail-02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/632ee0d5e846c06a12dc1bcc_room-oslo-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d5e846c06a12dc1bcc_room-oslo-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/632ee0d60ee1f19ef5ab3512_room-new-york-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d60ee1f19ef5ab3512_room-new-york-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/632ee0d649442a3960a31b3b_room-lisbon-preview.webp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\632ee0d649442a3960a31b3b_room-lisbon-preview.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/640017aa281a4304decb2703_buy-badge-text.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\640017aa281a4304decb2703_buy-badge-text.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/62ad735180e290601ef78dcb/6543ae02775d7b33689eff8a_buy-badge-webflow-icon.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\62ad735180e290601ef78dcb\6543ae02775d7b33689eff8a_buy-badge-webflow-icon.svg
+Content Type: image/svg+xml
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=62ad735180e290601ef78dcb
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\static\custom-checkbox-checkmark.589d534424.svg
+Content Type: image/svg+xml
+
+Uri: https://solve-template.webflow.io/
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/category/chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\category\chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/category/lamp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\category\lamp.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/category/sofa
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\category\sofa.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/checkout
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\checkout.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/contact
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\contact.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/faq
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\faq.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/home
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\home.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/journal
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\journal.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/journal/design-in-the-future
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\journal\design-in-the-future.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/journal/interior-design-trends
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\journal\interior-design-trends.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/journal/minimal-interior
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\journal\minimal-interior.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/bed-breakfast
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\bed-breakfast.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/berlin-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\berlin-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/classic-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\classic-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/cozy-home
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\cozy-home.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/designer-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\designer-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/elegant-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\elegant-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/elegant-lamp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\elegant-lamp.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/lisbon-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\lisbon-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/lisbon-style
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\lisbon-style.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/madrid-style
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\madrid-style.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/milan-classic
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\milan-classic.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/minimal-desk
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\minimal-desk.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/modern-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\modern-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/modern-kitchen
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\modern-kitchen.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/modern-lounge
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\modern-lounge.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/new-york-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\new-york-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/office-decoration
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\office-decoration.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/retro-lounge
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\retro-lounge.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/urban-garderobe
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\urban-garderobe.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/wood-stool
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\wood-stool.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/lookbook/wooden-furniture
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\lookbook\wooden-furniture.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/product/black-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\product\black-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/product/elegant-lamp
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\product\elegant-lamp.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/product/lisbon-sofa
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\product\lisbon-sofa.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/product/modern-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\product\modern-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/product/retro-chair
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\product\retro-chair.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/room/berlin
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\room\berlin.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/room/lisbon
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\room\lisbon.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/room/madrid
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\room\madrid.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/room/new-york
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\room\new-york.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/room/oslo
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\room\oslo.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/rooms
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\rooms.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/shop
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\shop.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/template-info/changelog
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\template-info\changelog.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/template-info/licenses
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\template-info\licenses.html
+Content Type: text/html
+
+Uri: https://solve-template.webflow.io/template-info/styleguide
+File Name: C:\Downloaded Web Sites\solve-template.webflow.io\template-info\styleguide.html
+Content Type: text/html
+
